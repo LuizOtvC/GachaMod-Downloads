@@ -22,6 +22,10 @@ Download the latest version from
 
 ## License
 
-GachaMod is distributed under a custom license.
+GachaMod is distributed under a custom proprietary license.
 
-See [LICENSE](LICENSE) for details.
+You are free to download and use official releases for Minecraft gameplay.
+
+Modification, redistribution, and republishing are not permitted without prior written authorization.
+
+See the [LICENSE](LICENSE) file for the complete terms.
